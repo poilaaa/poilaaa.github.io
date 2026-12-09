@@ -1,0 +1,143 @@
+
+/*
+corpo pagina
+sfondo pagina
+*/
+
+
+body{
+    background-color: rgba(116, 182, 199, 0.331);
+}
+
+/*
+logo pagina
+*/
+
+#logo {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    padding-right:5px;
+}
+
+/*
+Titolo pagina
+*/
+
+#titolo_pagina{
+    margin: 0;
+}
+
+#titolo{
+    background-color: lightsteelblue;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+}
+
+/*
+barra navigazione
+*/
+
+.barra_nav{
+
+    display: flex;
+    flex-wrap: nowrap;       /* Evita che gli elementi vadano a capo */
+    overflow-x: auto;        /* Attiva lo scorrimento orizzontale */
+    overflow-y: hidden;
+    white-space: nowrap;
+    gap: 10px;
+    padding: 9px;
+    width: 100%;
+    box-sizing: border-box;
+    scrollbar-width: none; /* Firefox */
+    background-color: lightsteelblue
+}
+
+
+.barra_nav a {
+    flex: 0 0 auto;          /* Impedisce agli elementi di restringersi */
+    display: block;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: white;
+    background-color: #187dcf68;
+    border-radius: 5px;
+}
+
+#barra_navigazione{
+    min-width: 0;
+}
+
+.barra_nav a:hover {
+    background-color: #008CBA;
+}
+
+.barra_nav::-webkit-scrollbar {
+    display: none;
+}
+
+
+
+
+/*
+sezione tendenza
+*/
+
+
+#tendenza {
+    color: white;
+    background-color:lightblue ;
+    text-align: center;
+    margin-top: 15px;
+    padding-top: 1.5px;
+    padding-bottom: 1.5px;
+}
+
+/*
+Sezione contenuto pagina
+*/
+
+
+.contenitori{
+    width: 250px;
+    height: 350px;
+    background-color: rgb(251, 247, 247);
+    text-align: center;
+    padding: 10px;
+    border: 2px solid white;
+}
+
+.contenitori img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.contenitori h3 {
+    color:lightskyblue;
+}
+
+.box {
+    padding-top: 15px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+/*
+footer pagina
+*/
+
+.footer{
+    color:white;
+    background-color: rgb(196, 195, 195);
+    text-align: center;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    margin-top: 20px;
+}
+
+
