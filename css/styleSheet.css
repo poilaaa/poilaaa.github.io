@@ -1,4 +1,5 @@
 
+<<<<<<< HEAD
 /*
 corpo pagina
 sfondo pagina
@@ -13,6 +14,8 @@ body{
 logo pagina
 */
 
+=======
+>>>>>>> cfadfc4f31dd92d7e892b7076ccb28474d34f8ec
 #logo {
     width: 50px;
     height: 50px;
@@ -20,10 +23,13 @@ logo pagina
     padding-right:5px;
 }
 
+<<<<<<< HEAD
 /*
 Titolo pagina
 */
 
+=======
+>>>>>>> cfadfc4f31dd92d7e892b7076ccb28474d34f8ec
 #titolo_pagina{
     margin: 0;
 }
@@ -38,6 +44,7 @@ Titolo pagina
     gap:20px;
 }
 
+<<<<<<< HEAD
 /*
 barra navigazione
 */
@@ -88,6 +95,35 @@ sezione tendenza
 */
 
 
+=======
+body{
+    background-color: azure;
+}
+
+ul {
+    background-color: lightblue;
+    list-style-type: none;
+    margin: 0;
+    overflow: hidden;
+}
+
+ul li {
+float: left;
+}
+
+ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 10px 40px;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    background-color: lightgray;
+}
+
+>>>>>>> cfadfc4f31dd92d7e892b7076ccb28474d34f8ec
 #tendenza {
     color: white;
     background-color:lightblue ;
@@ -97,11 +133,14 @@ sezione tendenza
     padding-bottom: 1.5px;
 }
 
+<<<<<<< HEAD
 /*
 Sezione contenuto pagina
 */
 
 
+=======
+>>>>>>> cfadfc4f31dd92d7e892b7076ccb28474d34f8ec
 .contenitori{
     width: 250px;
     height: 350px;
@@ -127,10 +166,13 @@ Sezione contenuto pagina
     justify-content: center;
 }
 
+<<<<<<< HEAD
 /*
 footer pagina
 */
 
+=======
+>>>>>>> cfadfc4f31dd92d7e892b7076ccb28474d34f8ec
 .footer{
     color:white;
     background-color: rgb(196, 195, 195);
